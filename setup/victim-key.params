@@ -1,0 +1,11 @@
+%echo Generating RSA signing key for SSS A2 (Flush+Reload victim)
+Key-Type: RSA
+Key-Length: 2048
+Key-Usage: sign
+Name-Real: SSS A2 Victim
+Name-Email: victim@sss-a2.local
+Expire-Date: 0
+# No "Passphrase:" line on purpose -> key is created UNPROTECTED (no passphrase),
+# so the unattended signing loop never stops to ask for one.
+%commit
+%echo Key generation done
